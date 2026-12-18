@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
@@ -9,33 +10,7 @@ import {
 } from 'lucide-react';
 import Statistiques from './Statistiques';
 import SauvegardeDonnees from './SauvegardeDonnees';
-
-
-
-
-
-function calculerStreak(histQuotidien) {
-  const TOTAL = 11;
-  const SEUIL = 0.67;
-  let streak = 0;
-  const today = new Date();
-  let i = 0;
-
-  while (true) {
-    const d = new Date(today);
-    d.setDate(today.getDate() - i);
-    const key = d.toISOString().split('T')[0];
-    const valeur = histQuotidien[key] || 0;
-    const pct = valeur / TOTAL;
-    if (pct >= SEUIL) {
-      streak++;
-      i++;
-    } else {
-      break;
-    }
-  }
-  return streak;
-}
+import { calculerStreak } from './StreakProgress';
 
 function Profil() {
   const navigate = useNavigate();
@@ -63,12 +38,8 @@ function Profil() {
     setEdition(false);
   };
 
-
-
- 
-
   return (
-    
+
     <div className="profil-wrap">
 <div className="entete-onglet">
   <h2 className="entete-onglet__titre">
@@ -164,7 +135,7 @@ function Profil() {
   )}
 </div>
 
-      
+
    <section className="profil-suivi">
   <Statistiques />
 
@@ -187,7 +158,7 @@ function Profil() {
   )}
 </section>
 
-    
+
 <SauvegardeDonnees />
 
      <section className="profil-a-propos">

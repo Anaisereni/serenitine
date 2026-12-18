@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { Heart, Salad, Moon, Flower2, Activity, Lightbulb, Smartphone } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import StreakProgress from './StreakProgress';
 
 const conseils = [
   { texte: "Commence ta journée avec un grand verre d'eau. Ton corps est déshydraté après une nuit de sommeil.", pilier: "Nutrition", couleur: "#EAF3DE", textColor: "#27500A" },
@@ -137,6 +138,8 @@ const ouvrirOutil = (pilier) => {
   </div>
 </div>
 
+      {/* Curseur de série de connexion */}
+      <StreakProgress />
 
       <div className="accueil-section-titre">Les 4 piliers</div>
 
