@@ -1,6 +1,7 @@
+
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Factory, HeartPulse, PersonStanding, Droplet, Droplets, AlertTriangle, Search, Moon, Dumbbell, Flower2, Pill, Carrot, Leaf, Activity, UtensilsCrossed, Nut, Wheat, SprayCan, Sparkles, Frown, Flame, Heart, Clock, Bath, Recycle, Beef, CigaretteOff, Candy, Brain, BedDouble, Coffee, Fish, BookOpen } from 'lucide-react';
+import { Factory, HeartPulse, PersonStanding, Droplet, Droplets, AlertTriangle, Search, Moon, Dumbbell, Flower2, Pill, Carrot, Leaf, Activity, UtensilsCrossed, Nut, Wheat, SprayCan, Sparkles, Frown, Flame, Heart, Clock, Bath, Recycle, Beef, CigaretteOff, Candy, Brain, BedDouble, Coffee, Fish, BookOpen, Users, Bike, Apple } from 'lucide-react';
 
 const articles = [
   {
@@ -895,163 +896,298 @@ const articles = [
     ]
   },
   {
-  id: 32,
-  titre: "Le stress et ses effets sur l'organisme",
-  pilier: "Stress",
-  emoji: "🧠",
-  resume: "Comment le stress agit sur le corps, ses effets à court et long terme, et pourquoi il est essentiel de le réguler.",
-  contenu: [
-    {
-      sous_titre: "Le stress : une réponse utile à l'origine",
-      texte: "Le stress est une réponse biologique primitive conçue pour nous protéger face à un danger. Face à une menace, le cerveau déclenche la libération d'adrénaline et de cortisol, les hormones du stress. Le cœur s'accélère, les muscles se contractent, les sens s'aiguisent. Cette réaction de 'fuite ou combat' était essentielle pour la survie de nos ancêtres. Le problème est que notre cerveau ne distingue pas un danger physique réel d'une pression professionnelle ou d'une inquiétude, il déclenche la même réponse dans les deux cas."
-    },
-    {
-      sous_titre: "Les effets du stress aigu sur le corps",
-      texte: "Un stress ponctuel et de courte durée peut être bénéfique, il améliore la concentration, la performance et la réactivité. C'est ce qu'on appelle l'eustress. Mais même un stress aigu provoque des effets physiques immédiats : augmentation de la fréquence cardiaque et de la tension artérielle, tensions musculaires, ralentissement de la digestion, accélération de la respiration, suppression temporaire du système immunitaire. Ces effets sont normaux et réversibles dès que la menace disparaît."
-    },
-    {
-      sous_titre: "Le stress chronique : quand le corps s'épuise",
-      texte: "C'est le stress chronique, celui qui dure dans le temps sans répit, qui est véritablement dangereux pour la santé. Un taux de cortisol élevé en permanence perturbe presque tous les systèmes du corps : le système cardiovasculaire (risque accru d'hypertension, d'infarctus), le système immunitaire (plus grande vulnérabilité aux infections et aux maladies auto-immunes), le système digestif (troubles intestinaux, côlon irritable), le système hormonal (dérèglement de la thyroïde, problèmes de fertilité) et le cerveau lui-même (anxiété, dépression, troubles de la mémoire)."
-    },
-    {
-      sous_titre: "Stress et sommeil : un cercle vicieux",
-      texte: "Le stress et le sommeil sont étroitement liés dans un cercle vicieux. Le cortisol, hormone du stress, est naturellement élevé le matin pour nous réveiller et bas le soir pour permettre l'endormissement. Un stress chronique maintient le cortisol élevé en soirée, ce qui retarde l'endormissement, fragmente le sommeil et réduit le sommeil profond réparateur. Or le manque de sommeil augmente à son tour la sensibilité au stress et la production de cortisol. Prendre soin de son sommeil est donc aussi une façon de réguler son stress."
-    },
-    {
-      sous_titre: "Les techniques validées pour réguler le stress",
-      texte: "Plusieurs approches ont démontré scientifiquement leur efficacité pour réduire le cortisol et calmer le système nerveux. La cohérence cardiaque (5 respirations par minute pendant 5 minutes) réduit le cortisol en quelques minutes. L'activité physique régulière est l'un des meilleurs anti-stress naturels, elle métabolise le cortisol et libère des endorphines. La méditation de pleine conscience modifie structurellement le cerveau après seulement 8 semaines de pratique régulière. Le contact avec la nature, le lien social et le sommeil suffisant sont également des régulateurs puissants du stress."
-    }
-  ]
-},
-{
-  id: 33,
-  titre: "Le sommeil : pourquoi il est vital et comment l'optimiser",
-  pilier: "Sommeil",
-  emoji: "😴",
-  resume: "Ce qui se passe vraiment pendant le sommeil, les conséquences du manque de sommeil et les clés pour mieux dormir.",
-  contenu: [
-    {
-      sous_titre: "Le sommeil, bien plus qu'un simple repos",
-      texte: "Pendant le sommeil, le corps est loin d'être inactif. C'est une période de régénération intense : le cerveau consolide les apprentissages et les souvenirs de la journée, élimine les déchets métaboliques accumulés (dont les protéines liées à la maladie d'Alzheimer) grâce au système glymphatique, et régule les émotions. Le corps, lui, sécrète l'hormone de croissance, répare les tissus musculaires, renforce le système immunitaire et régule les hormones de la faim. Un sommeil de qualité n'est pas un luxe, c'est une nécessité biologique fondamentale."
-    },
-    {
-      sous_titre: "Les cycles du sommeil et leur importance",
-      texte: "Le sommeil se compose de cycles d'environ 90 minutes, répétés 4 à 6 fois par nuit. Chaque cycle comprend du sommeil léger, du sommeil profond et du sommeil paradoxal (REM). Le sommeil profond, dominant en première partie de nuit, est celui de la récupération physique et du renforcement immunitaire. Le sommeil paradoxal, plus abondant en fin de nuit, est essentiel pour la mémoire émotionnelle et la créativité. Réduire son temps de sommeil, même d'une heure, ampute principalement le sommeil paradoxal, le plus précieux cognitivement."
-    },
-    {
-      sous_titre: "Les conséquences du manque de sommeil",
-      texte: "Dormir moins de 7 heures par nuit de façon régulière a des conséquences mesurables sur la santé. À court terme : baisse de la concentration, des performances cognitives et de la réactivité, irritabilité, augmentation des envies de sucre et de gras, affaiblissement des défenses immunitaires. À long terme : risque accru de diabète de type 2, d'obésité, d'hypertension, de maladies cardiovasculaires, de dépression et de déclin cognitif. Les études montrent que conduire avec moins de 5 heures de sommeil présente un risque d'accident comparable à l'alcool au volant."
-    },
-    {
-      sous_titre: "Les piliers d'un bon sommeil",
-      texte: "Plusieurs habitudes ont un impact direct sur la qualité du sommeil. La régularité des horaires est la plus importante, se coucher et se lever à heure fixe, même le week-end, stabilise l'horloge biologique. La température de la chambre idéale se situe entre 16 et 18°C, le corps a besoin de se refroidir pour s'endormir. L'obscurité totale est essentielle car même une faible lumière perturbe la sécrétion de mélatonine. Éviter les écrans et les activités stimulantes dans les 2 heures avant le coucher permet au cerveau d'entrer progressivement en mode veille."
-    },
-    {
-      sous_titre: "Ce qui perturbe le sommeil sans qu'on le sache",
-      texte: "Certains facteurs perturbent le sommeil de façon insidieuse. L'alcool, souvent perçu comme un aide-sommeil, fragmente en réalité le sommeil et supprime le sommeil paradoxal, on s'endort plus vite mais on dort moins bien. La caféine a une demi-vie de 5 à 7 heures, un café à 16h signifie que la moitié de la caféine est encore active à 23h. Le sport intensif le soir élève la température corporelle et le cortisol, retardant l'endormissement. Le stress et les pensées ruminantes activent le système nerveux sympathique, incompatible avec l'endormissement."
-    }
-  ]
-},
-{
-  id: 34,
-  titre: "Café et thé : alliés ou ennemis de la santé ?",
-  pilier: "Nutrition",
-  emoji: "☕",
-  resume: "Ce que la science dit vraiment sur le café et le thé, leurs bénéfices, leurs limites et comment les consommer intelligemment.",
-  contenu: [
-    {
-      sous_titre: "Le café : plus de bénéfices qu'on ne le croit",
-      texte: "Le café est l'une des boissons les plus étudiées au monde et sa réputation a bien évolué. Les études récentes montrent qu'une consommation modérée de 2 à 4 tasses par jour est associée à une réduction du risque de diabète de type 2, de maladies cardiovasculaires, de maladies neurodégénératives (Parkinson, Alzheimer) et de certains cancers. Le café est également la première source d'antioxydants dans l'alimentation occidentale. Ces bénéfices sont liés non seulement à la caféine mais aussi aux nombreux polyphénols qu'il contient."
-    },
-    {
-      sous_titre: "Le thé : une boisson aux multiples vertus",
-      texte: "Le thé vert est particulièrement riche en catéchines, des antioxydants puissants qui protègent les cellules du stress oxydatif. Il contient également de la L-théanine, un acide aminé qui favorise un état de calme et de concentration sans somnolence, ce qui explique l'effet 'zen mais alerte' caractéristique du thé vert. Le thé noir, lui, est riche en théaflavines, bénéfiques pour la santé cardiovasculaire. Les thés fermentés comme le pu-erh auraient des effets positifs sur le microbiote intestinal. Le thé blanc, peu transformé, est particulièrement riche en antioxydants."
-    },
-    {
-      sous_titre: "La caféine : comment elle agit et ses limites",
-      texte: "La caféine agit en bloquant les récepteurs à l'adénosine, une molécule qui favorise la somnolence. Elle améliore la vigilance, la concentration, les performances physiques et l'humeur. Mais elle a aussi des effets indésirables à haute dose : anxiété, palpitations, troubles du sommeil, dépendance légère. La sensibilité à la caféine est très variable selon les individus, en fonction de leur génétique. La dose considérée comme sûre pour la majorité des adultes est de 400 mg par jour, soit environ 4 expressos. Femmes enceintes et allaitantes doivent limiter leur consommation à 200 mg par jour."
-    },
-    {
-      sous_titre: "Quand et comment consommer café et thé intelligemment",
-      texte: "Le moment de consommation est crucial. Boire un café dès le réveil n'est pas optimal, le cortisol, naturellement élevé entre 8h et 9h, fait déjà son effet stimulant. Attendre 1h à 1h30 après le réveil pour prendre son premier café maximise ses effets. Éviter toute caféine après 14h-15h pour ne pas perturber le sommeil. Boire son café après un repas plutôt qu'à jeun réduit son impact sur l'acidité gastrique. Ne pas ajouter de sucre ou de lait en excès, le café noir reste la forme la plus bénéfique pour la santé."
-    },
-    {
-      sous_titre: "Ce qu'il vaut mieux éviter",
-      texte: "Toutes les formes de café et de thé ne se valent pas. Les boissons à base de café avec sucre ajouté, sirops aromatisés et crèmes (type Frappuccino) n'ont plus grand chose à voir avec les bénéfices santé du café, elles sont avant tout des desserts liquides très caloriques. Le café filtre est préférable au café bouilli (cafetière à piston) car il retient les diterpènes, des substances qui élèvent le cholestérol LDL. Les thés en sachets industriels contiennent souvent des résidus de pesticides, préférer les thés en vrac de qualité. Enfin, les boissons énergisantes contenant de la caféine sont à éviter, leur composition globale est délétère pour la santé."
-    }
-  ]
-},
-{
-  id: 35,
-  titre: "Les oméga-3 : pourquoi ils sont essentiels et où les trouver",
-  pilier: "Nutrition",
-  emoji: "🐟",
-  resume: "Le rôle des oméga-3 dans l'organisme, les différences entre sources animales et végétales, et comment couvrir ses besoins au quotidien.",
-  contenu: [
-    {
-      sous_titre: "Les oméga-3 : des graisses indispensables",
-      texte: "Les oméga-3 sont des acides gras polyinsaturés dits 'essentiels', le corps ne sait pas les fabriquer et doit les obtenir par l'alimentation. Ils jouent un rôle fondamental dans la structure des membranes cellulaires, notamment dans le cerveau dont 60% de la matière sèche est composée de graisses, majoritairement des oméga-3. Ils ont des effets anti-inflammatoires puissants, protègent le système cardiovasculaire, soutiennent la santé mentale (dépression, anxiété) et sont essentiels au développement du cerveau du fœtus pendant la grossesse."
-    },
-    {
-      sous_titre: "Les trois types d'oméga-3 et leurs différences",
-      texte: "Il existe trois principaux oméga-3 aux rôles distincts. L'ALA (acide alpha-linolénique) est d'origine végétale, on le trouve dans les graines de lin, les noix, l'huile de colza. Il est précurseur des deux autres mais la conversion est très limitée dans l'organisme (moins de 5%). L'EPA (acide eicosapentaénoïque) et le DHA (acide docosahexaénoïque) sont les formes directement utilisables par le corps, on les trouve principalement dans les poissons gras et les algues marines. Ce sont ces deux formes qui sont responsables de la majorité des bénéfices santé des oméga-3."
-    },
-    {
-      sous_titre: "Sources animales : les poissons gras en tête",
-      texte: "Les poissons gras sont la source la plus concentrée et la plus biodisponible d'EPA et de DHA. Les plus riches sont les petits poissons gras, sardines, maquereaux, harengs, anchois, qui présentent également l'avantage d'être bas dans la chaîne alimentaire et donc moins chargés en métaux lourds que les grands poissons comme le thon ou le saumon. La recommandation est de consommer 2 portions de poissons gras par semaine. Les œufs de poules élevées en plein air et nourries aux graines de lin sont également une bonne source d'oméga-3."
-    },
-    {
-      sous_titre: "Sources végétales : utiles mais insuffisantes seules",
-      texte: "Pour les végétariens et végétaliens, les sources végétales d'oméga-3 sont importantes mais ne couvrent pas tous les besoins. Les graines de lin moulues, les graines de chia, les noix et l'huile de colza apportent de l'ALA en quantité intéressante. Cependant, la conversion de l'ALA en EPA et DHA étant très faible, ces sources seules ne suffisent généralement pas à couvrir les besoins en EPA et DHA. La solution pour les personnes ne consommant pas de poisson est la supplémentation en huile d'algues, la source primaire d'où les poissons tirent eux-mêmes leurs oméga-3, et donc 100% végétale."
-    },
-    {
-      sous_titre: "Le ratio oméga-6/oméga-3 : le vrai enjeu",
-      texte: "Au-delà de la quantité d'oméga-3, c'est le ratio oméga-6/oméga-3 qui est crucial pour la santé. Ces deux familles de graisses entrent en compétition pour les mêmes enzymes, un excès d'oméga-6 bloque l'utilisation des oméga-3. Le ratio idéal est de 4:1 (oméga-6/oméga-3) mais l'alimentation occidentale moderne atteint souvent 15:1 à 20:1, en raison de la surconsommation d'huiles végétales riches en oméga-6 (tournesol, maïs, soja). Réduire ces huiles au profit de l'huile d'olive et de colza, et augmenter la consommation de poissons gras, est la stratégie la plus efficace pour rééquilibrer ce ratio."
-    }
-  ]
-},
-{
-  id: 36,
-  titre: "La literie : la base d'un sommeil vraiment réparateur",
-  pilier: "Sommeil",
-  emoji: "🛏️",
-  resume: "Comment ton matelas, ton oreiller et tes draps influencent la qualité de ton sommeil, et comment les choisir et les renouveler.",
-  contenu: [
-    {
-      sous_titre: "Un tiers de ta vie passé dans ton lit",
-      texte: "On soigne son alimentation, on bouge, on gère son stress... et on dort parfois sur un matelas qui a dix ans de trop. Pourtant, la literie est l'environnement dans lequel ton corps récupère chaque nuit. Un lit inadapté peut fragmenter ton sommeil, entretenir des tensions musculaires et te faire te réveiller fatigué malgré des nuits de durée suffisante."
-    },
-    {
-      sous_titre: "Le soutien du dos : garder une colonne alignée",
-      texte: "Pendant la nuit, ta colonne vertébrale doit rester dans son alignement naturel. Un matelas trop mou laisse le bassin s'affaisser, un matelas trop dur crée des points de pression sur les épaules et les hanches. Dans les deux cas, tu risques de te réveiller avec des raideurs lombaires ou cervicales. En général, un soutien ferme associé à un accueil modéré convient à une majorité de dormeurs, mais le bon choix dépend de ta morphologie, de ta position de sommeil et de tes éventuelles douleurs. Le meilleur test reste de s'allonger plusieurs minutes sur le matelas dans ta position habituelle."
-    },
-    {
-      sous_titre: "La température : un facteur clé de sommeil profond",
-      texte: "Pour s'endormir et rester endormi, ton corps doit légèrement baisser sa température interne. Une literie qui retient la chaleur ou l'humidité perturbe ce mécanisme : tu transpires, tu te réveilles sans t'en rendre compte et tes cycles de sommeil profond sont écourtés. Les matières respirantes comme le coton, le lin ou la laine aident à garder un microclimat stable sous la couette. Dans la chambre, une température autour de 18 °C est généralement recommandée."
-    },
-    {
-      sous_titre: "L'oreiller : adapte-le à ta position",
-      texte: "L'oreiller a un seul rôle : maintenir ta nuque dans l'axe de ta colonne. Sur le dos, choisis une hauteur moyenne qui épouse la courbe du cou. Sur le côté, il faut un oreiller plus haut pour combler l'espace entre l'épaule et la tête. Sur le ventre, privilégie un oreiller très fin, voire aucun, car cette position est la plus contraignante pour les cervicales. Si tu changes souvent de position, un oreiller de hauteur moyenne et à la mousse adaptable est souvent le meilleur compromis."
-    },
-    {
-      sous_titre: "Hygiène : acariens et poussières",
-      texte: "Matelas et oreillers accumulent avec le temps de la poussière, de l'humidité et des acariens. Chez les personnes sensibles, cela peut favoriser le nez qui coule, la toux nocturne ou les irritations de la peau. Aère ton lit chaque matin en ouvrant la couette, lave tes draps régulièrement et, quand les étiquettes le permettent, à 60 °C pour limiter les acariens. Une housse de protection lavable sur le matelas facilite l'entretien."
-    },
-    {
-      sous_titre: "Quand renouveler ta literie ?",
-      texte: "Un matelas se change en moyenne tous les 8 à 10 ans, plus tôt s'il s'affaisse, craque ou si tu te réveilles régulièrement courbaturé. Un oreiller se renouvelle tous les 1 à 2 ans, car il perd son soutien et accumule les saletés. Ton mini-test : sur le côté, ta colonne forme-t-elle une ligne droite ? As-tu des raideurs au réveil qui disparaissent dans la journée ? As-tu trop chaud ou trop froid la nuit ? Si tu réponds oui à plusieurs de ces questions, ta literie mérite probablement ton attention."
-    },
-    {
-      sous_titre: "Collaboration commerciale",
-      texte: "Découvre Litier français, des matelas qui s'adaptent à ton corps et à tes positions, pour des nuits réparatrices. Le lien ci-dessous est un lien d'affiliation :",
-      lien: {
-        label: "Découvrir la literie Litier Français",
-        url: "https://www.litierfrancais.com/?utm_source=affiliation&utm_medium=Blog%20Media&utm_campaign=S%C3%A9r%C3%A9nitine&ae=234"
+    id: 32,
+    titre: "Le stress et ses effets sur l'organisme",
+    pilier: "Stress",
+    emoji: "🧠",
+    resume: "Comment le stress agit sur le corps, ses effets à court et long terme, et pourquoi il est essentiel de le réguler.",
+    contenu: [
+      {
+        sous_titre: "Le stress : une réponse utile à l'origine",
+        texte: "Le stress est une réponse biologique primitive conçue pour nous protéger face à un danger. Face à une menace, le cerveau déclenche la libération d'adrénaline et de cortisol, les hormones du stress. Le cœur s'accélère, les muscles se contractent, les sens s'aiguisent. Cette réaction de 'fuite ou combat' était essentielle pour la survie de nos ancêtres. Le problème est que notre cerveau ne distingue pas un danger physique réel d'une pression professionnelle ou d'une inquiétude, il déclenche la même réponse dans les deux cas."
+      },
+      {
+        sous_titre: "Les effets du stress aigu sur le corps",
+        texte: "Un stress ponctuel et de courte durée peut être bénéfique, il améliore la concentration, la performance et la réactivité. C'est ce qu'on appelle l'eustress. Mais même un stress aigu provoque des effets physiques immédiats : augmentation de la fréquence cardiaque et de la tension artérielle, tensions musculaires, ralentissement de la digestion, accélération de la respiration, suppression temporaire du système immunitaire. Ces effets sont normaux et réversibles dès que la menace disparaît."
+      },
+      {
+        sous_titre: "Le stress chronique : quand le corps s'épuise",
+        texte: "C'est le stress chronique, celui qui dure dans le temps sans répit, qui est véritablement dangereux pour la santé. Un taux de cortisol élevé en permanence perturbe presque tous les systèmes du corps : le système cardiovasculaire (risque accru d'hypertension, d'infarctus), le système immunitaire (plus grande vulnérabilité aux infections et aux maladies auto-immunes), le système digestif (troubles intestinaux, côlon irritable), le système hormonal (dérèglement de la thyroïde, problèmes de fertilité) et le cerveau lui-même (anxiété, dépression, troubles de la mémoire)."
+      },
+      {
+        sous_titre: "Stress et sommeil : un cercle vicieux",
+        texte: "Le stress et le sommeil sont étroitement liés dans un cercle vicieux. Le cortisol, hormone du stress, est naturellement élevé le matin pour nous réveiller et bas le soir pour permettre l'endormissement. Un stress chronique maintient le cortisol élevé en soirée, ce qui retarde l'endormissement, fragmente le sommeil et réduit le sommeil profond réparateur. Or le manque de sommeil augmente à son tour la sensibilité au stress et la production de cortisol. Prendre soin de son sommeil est donc aussi une façon de réguler son stress."
+      },
+      {
+        sous_titre: "Les techniques validées pour réguler le stress",
+        texte: "Plusieurs approches ont démontré scientifiquement leur efficacité pour réduire le cortisol et calmer le système nerveux. La cohérence cardiaque (5 respirations par minute pendant 5 minutes) réduit le cortisol en quelques minutes. L'activité physique régulière est l'un des meilleurs anti-stress naturels, elle métabolise le cortisol et libère des endorphines. La méditation de pleine conscience modifie structurellement le cerveau après seulement 8 semaines de pratique régulière. Le contact avec la nature, le lien social et le sommeil suffisant sont également des régulateurs puissants du stress."
       }
-    }
-  ]
-}
+    ]
+  },
+  {
+    id: 33,
+    titre: "Le sommeil : pourquoi il est vital et comment l'optimiser",
+    pilier: "Sommeil",
+    emoji: "😴",
+    resume: "Ce qui se passe vraiment pendant le sommeil, les conséquences du manque de sommeil et les clés pour mieux dormir.",
+    contenu: [
+      {
+        sous_titre: "Le sommeil, bien plus qu'un simple repos",
+        texte: "Pendant le sommeil, le corps est loin d'être inactif. C'est une période de régénération intense : le cerveau consolide les apprentissages et les souvenirs de la journée, élimine les déchets métaboliques accumulés (dont les protéines liées à la maladie d'Alzheimer) grâce au système glymphatique, et régule les émotions. Le corps, lui, sécrète l'hormone de croissance, répare les tissus musculaires, renforce le système immunitaire et régule les hormones de la faim. Un sommeil de qualité n'est pas un luxe, c'est une nécessité biologique fondamentale."
+      },
+      {
+        sous_titre: "Les cycles du sommeil et leur importance",
+        texte: "Le sommeil se compose de cycles d'environ 90 minutes, répétés 4 à 6 fois par nuit. Chaque cycle comprend du sommeil léger, du sommeil profond et du sommeil paradoxal (REM). Le sommeil profond, dominant en première partie de nuit, est celui de la récupération physique et du renforcement immunitaire. Le sommeil paradoxal, plus abondant en fin de nuit, est essentiel pour la mémoire émotionnelle et la créativité. Réduire son temps de sommeil, même d'une heure, ampute principalement le sommeil paradoxal, le plus précieux cognitivement."
+      },
+      {
+        sous_titre: "Les conséquences du manque de sommeil",
+        texte: "Dormir moins de 7 heures par nuit de façon régulière a des conséquences mesurables sur la santé. À court terme : baisse de la concentration, des performances cognitives et de la réactivité, irritabilité, augmentation des envies de sucre et de gras, affaiblissement des défenses immunitaires. À long terme : risque accru de diabète de type 2, d'obésité, d'hypertension, de maladies cardiovasculaires, de dépression et de déclin cognitif. Les études montrent que conduire avec moins de 5 heures de sommeil présente un risque d'accident comparable à l'alcool au volant."
+      },
+      {
+        sous_titre: "Les piliers d'un bon sommeil",
+        texte: "Plusieurs habitudes ont un impact direct sur la qualité du sommeil. La régularité des horaires est la plus importante, se coucher et se lever à heure fixe, même le week-end, stabilise l'horloge biologique. La température de la chambre idéale se situe entre 16 et 18°C, le corps a besoin de se refroidir pour s'endormir. L'obscurité totale est essentielle car même une faible lumière perturbe la sécrétion de mélatonine. Éviter les écrans et les activités stimulantes dans les 2 heures avant le coucher permet au cerveau d'entrer progressivement en mode veille."
+      },
+      {
+        sous_titre: "Ce qui perturbe le sommeil sans qu'on le sache",
+        texte: "Certains facteurs perturbent le sommeil de façon insidieuse. L'alcool, souvent perçu comme un aide-sommeil, fragmente en réalité le sommeil et supprime le sommeil paradoxal, on s'endort plus vite mais on dort moins bien. La caféine a une demi-vie de 5 à 7 heures, un café à 16h signifie que la moitié de la caféine est encore active à 23h. Le sport intensif le soir élève la température corporelle et le cortisol, retardant l'endormissement. Le stress et les pensées ruminantes activent le système nerveux sympathique, incompatible avec l'endormissement."
+      }
+    ]
+  },
+  {
+    id: 34,
+    titre: "Café et thé : alliés ou ennemis de la santé ?",
+    pilier: "Nutrition",
+    emoji: "☕",
+    resume: "Ce que la science dit vraiment sur le café et le thé, leurs bénéfices, leurs limites et comment les consommer intelligemment.",
+    contenu: [
+      {
+        sous_titre: "Le café : plus de bénéfices qu'on ne le croit",
+        texte: "Le café est l'une des boissons les plus étudiées au monde et sa réputation a bien évolué. Les études récentes montrent qu'une consommation modérée de 2 à 4 tasses par jour est associée à une réduction du risque de diabète de type 2, de maladies cardiovasculaires, de maladies neurodégénératives (Parkinson, Alzheimer) et de certains cancers. Le café est également la première source d'antioxydants dans l'alimentation occidentale. Ces bénéfices sont liés non seulement à la caféine mais aussi aux nombreux polyphénols qu'il contient."
+      },
+      {
+        sous_titre: "Le thé : une boisson aux multiples vertus",
+        texte: "Le thé vert est particulièrement riche en catéchines, des antioxydants puissants qui protègent les cellules du stress oxydatif. Il contient également de la L-théanine, un acide aminé qui favorise un état de calme et de concentration sans somnolence, ce qui explique l'effet 'zen mais alerte' caractéristique du thé vert. Le thé noir, lui, est riche en théaflavines, bénéfiques pour la santé cardiovasculaire. Les thés fermentés comme le pu-erh auraient des effets positifs sur le microbiote intestinal. Le thé blanc, peu transformé, est particulièrement riche en antioxydants."
+      },
+      {
+        sous_titre: "La caféine : comment elle agit et ses limites",
+        texte: "La caféine agit en bloquant les récepteurs à l'adénosine, une molécule qui favorise la somnolence. Elle améliore la vigilance, la concentration, les performances physiques et l'humeur. Mais elle a aussi des effets indésirables à haute dose : anxiété, palpitations, troubles du sommeil, dépendance légère. La sensibilité à la caféine est très variable selon les individus, en fonction de leur génétique. La dose considérée comme sûre pour la majorité des adultes est de 400 mg par jour, soit environ 4 expressos. Femmes enceintes et allaitantes doivent limiter leur consommation à 200 mg par jour."
+      },
+      {
+        sous_titre: "Quand et comment consommer café et thé intelligemment",
+        texte: "Le moment de consommation est crucial. Boire un café dès le réveil n'est pas optimal, le cortisol, naturellement élevé entre 8h et 9h, fait déjà son effet stimulant. Attendre 1h à 1h30 après le réveil pour prendre son premier café maximise ses effets. Éviter toute caféine après 14h-15h pour ne pas perturber le sommeil. Boire son café après un repas plutôt qu'à jeun réduit son impact sur l'acidité gastrique. Ne pas ajouter de sucre ou de lait en excès, le café noir reste la forme la plus bénéfique pour la santé."
+      },
+      {
+        sous_titre: "Ce qu'il vaut mieux éviter",
+        texte: "Toutes les formes de café et de thé ne se valent pas. Les boissons à base de café avec sucre ajouté, sirops aromatisés et crèmes (type Frappuccino) n'ont plus grand chose à voir avec les bénéfices santé du café, elles sont avant tout des desserts liquides très caloriques. Le café filtre est préférable au café bouilli (cafetière à piston) car il retient les diterpènes, des substances qui élèvent le cholestérol LDL. Les thés en sachets industriels contiennent souvent des résidus de pesticides, préférer les thés en vrac de qualité. Enfin, les boissons énergisantes contenant de la caféine sont à éviter, leur composition globale est délétère pour la santé."
+      }
+    ]
+  },
+  {
+    id: 35,
+    titre: "Les oméga-3 : pourquoi ils sont essentiels et où les trouver",
+    pilier: "Nutrition",
+    emoji: "🐟",
+    resume: "Le rôle des oméga-3 dans l'organisme, les différences entre sources animales et végétales, et comment couvrir ses besoins au quotidien.",
+    contenu: [
+      {
+        sous_titre: "Les oméga-3 : des graisses indispensables",
+        texte: "Les oméga-3 sont des acides gras polyinsaturés dits 'essentiels', le corps ne sait pas les fabriquer et doit les obtenir par l'alimentation. Ils jouent un rôle fondamental dans la structure des membranes cellulaires, notamment dans le cerveau dont 60% de la matière sèche est composée de graisses, majoritairement des oméga-3. Ils ont des effets anti-inflammatoires puissants, protègent le système cardiovasculaire, soutiennent la santé mentale (dépression, anxiété) et sont essentiels au développement du cerveau du fœtus pendant la grossesse."
+      },
+      {
+        sous_titre: "Les trois types d'oméga-3 et leurs différences",
+        texte: "Il existe trois principaux oméga-3 aux rôles distincts. L'ALA (acide alpha-linolénique) est d'origine végétale, on le trouve dans les graines de lin, les noix, l'huile de colza. Il est précurseur des deux autres mais la conversion est très limitée dans l'organisme (moins de 5%). L'EPA (acide eicosapentaénoïque) et le DHA (acide docosahexaénoïque) sont les formes directement utilisables par le corps, on les trouve principalement dans les poissons gras et les algues marines. Ce sont ces deux formes qui sont responsables de la majorité des bénéfices santé des oméga-3."
+      },
+      {
+        sous_titre: "Sources animales : les poissons gras en tête",
+        texte: "Les poissons gras sont la source la plus concentrée et la plus biodisponible d'EPA et de DHA. Les plus riches sont les petits poissons gras, sardines, maquereaux, harengs, anchois, qui présentent également l'avantage d'être bas dans la chaîne alimentaire et donc moins chargés en métaux lourds que les grands poissons comme le thon ou le saumon. La recommandation est de consommer 2 portions de poissons gras par semaine. Les œufs de poules élevées en plein air et nourries aux graines de lin sont également une bonne source d'oméga-3."
+      },
+      {
+        sous_titre: "Sources végétales : utiles mais insuffisantes seules",
+        texte: "Pour les végétariens et végétaliens, les sources végétales d'oméga-3 sont importantes mais ne couvrent pas tous les besoins. Les graines de lin moulues, les graines de chia, les noix et l'huile de colza apportent de l'ALA en quantité intéressante. Cependant, la conversion de l'ALA en EPA et DHA étant très faible, ces sources seules ne suffisent généralement pas à couvrir les besoins en EPA et DHA. La solution pour les personnes ne consommant pas de poisson est la supplémentation en huile d'algues, la source primaire d'où les poissons tirent eux-mêmes leurs oméga-3, et donc 100% végétale."
+      },
+      {
+        sous_titre: "Le ratio oméga-6/oméga-3 : le vrai enjeu",
+        texte: "Au-delà de la quantité d'oméga-3, c'est le ratio oméga-6/oméga-3 qui est crucial pour la santé. Ces deux familles de graisses entrent en compétition pour les mêmes enzymes, un excès d'oméga-6 bloque l'utilisation des oméga-3. Le ratio idéal est de 4:1 (oméga-6/oméga-3) mais l'alimentation occidentale moderne atteint souvent 15:1 à 20:1, en raison de la surconsommation d'huiles végétales riches en oméga-6 (tournesol, maïs, soja). Réduire ces huiles au profit de l'huile d'olive et de colza, et augmenter la consommation de poissons gras, est la stratégie la plus efficace pour rééquilibrer ce ratio."
+      }
+    ]
+  },
+  {
+    id: 36,
+    titre: "La literie : la base d'un sommeil vraiment réparateur",
+    pilier: "Sommeil",
+    emoji: "🛏️",
+    resume: "Comment ton matelas, ton oreiller et tes draps influencent la qualité de ton sommeil, et comment les choisir et les renouveler.",
+    contenu: [
+      {
+        sous_titre: "Un tiers de ta vie passé dans ton lit",
+        texte: "On soigne son alimentation, on bouge, on gère son stress... et on dort parfois sur un matelas qui a dix ans de trop. Pourtant, la literie est l'environnement dans lequel ton corps récupère chaque nuit. Un lit inadapté peut fragmenter ton sommeil, entretenir des tensions musculaires et te faire te réveiller fatigué malgré des nuits de durée suffisante."
+      },
+      {
+        sous_titre: "Le soutien du dos : garder une colonne alignée",
+        texte: "Pendant la nuit, ta colonne vertébrale doit rester dans son alignement naturel. Un matelas trop mou laisse le bassin s'affaisser, un matelas trop dur crée des points de pression sur les épaules et les hanches. Dans les deux cas, tu risques de te réveiller avec des raideurs lombaires ou cervicales. En général, un soutien ferme associé à un accueil modéré convient à une majorité de dormeurs, mais le bon choix dépend de ta morphologie, de ta position de sommeil et de tes éventuelles douleurs. Le meilleur test reste de s'allonger plusieurs minutes sur le matelas dans ta position habituelle."
+      },
+      {
+        sous_titre: "La température : un facteur clé de sommeil profond",
+        texte: "Pour s'endormir et rester endormi, ton corps doit légèrement baisser sa température interne. Une literie qui retient la chaleur ou l'humidité perturbe ce mécanisme : tu transpires, tu te réveilles sans t'en rendre compte et tes cycles de sommeil profond sont écourtés. Les matières respirantes comme le coton, le lin ou la laine aident à garder un microclimat stable sous la couette. Dans la chambre, une température autour de 18 °C est généralement recommandée."
+      },
+      {
+        sous_titre: "L'oreiller : adapte-le à ta position",
+        texte: "L'oreiller a un seul rôle : maintenir ta nuque dans l'axe de ta colonne. Sur le dos, choisis une hauteur moyenne qui épouse la courbe du cou. Sur le côté, il faut un oreiller plus haut pour combler l'espace entre l'épaule et la tête. Sur le ventre, privilégie un oreiller très fin, voire aucun, car cette position est la plus contraignante pour les cervicales. Si tu changes souvent de position, un oreiller de hauteur moyenne et à la mousse adaptable est souvent le meilleur compromis."
+      },
+      {
+        sous_titre: "Hygiène : acariens et poussières",
+        texte: "Matelas et oreillers accumulent avec le temps de la poussière, de l'humidité et des acariens. Chez les personnes sensibles, cela peut favoriser le nez qui coule, la toux nocturne ou les irritations de la peau. Aère ton lit chaque matin en ouvrant la couette, lave tes draps régulièrement et, quand les étiquettes le permettent, à 60 °C pour limiter les acariens. Une housse de protection lavable sur le matelas facilite l'entretien."
+      },
+      {
+        sous_titre: "Quand renouveler ta literie ?",
+        texte: "Un matelas se change en moyenne tous les 8 à 10 ans, plus tôt s'il s'affaisse, craque ou si tu te réveilles régulièrement courbaturé. Un oreiller se renouvelle tous les 1 à 2 ans, car il perd son soutien et accumule les saletés. Ton mini-test : sur le côté, ta colonne forme-t-elle une ligne droite ? As-tu des raideurs au réveil qui disparaissent dans la journée ? As-tu trop chaud ou trop froid la nuit ? Si tu réponds oui à plusieurs de ces questions, ta literie mérite probablement ton attention."
+      },
+      {
+        sous_titre: "Collaboration commerciale",
+        texte: "Découvre Litier français, des matelas qui s'adaptent à ton corps et à tes positions, pour des nuits réparatrices. Le lien ci-dessous est un lien d'affiliation :",
+        lien: {
+          label: "Découvrir la literie Litier Français",
+          url: "https://www.litierfrancais.com/?utm_source=affiliation&utm_medium=Blog%20Media&utm_campaign=S%C3%A9r%C3%A9nitine&ae=234"
+        }
+      }
+    ]
+  },
+  {
+    id: 37,
+    titre: "L'importance de la vie sociale",
+    pilier: "Environnement",
+    emoji: "🤝",
+    dateAjout: "2026-12-19",
+    resume: "Pourquoi nos relations comptent autant que l'alimentation ou le sport pour la santé, et comment entretenir son entourage au quotidien.",
+    contenu: [
+      {
+        sous_titre: "Un besoin aussi fondamental que manger ou dormir",
+        texte: "L'être humain est une espèce sociale : pendant des milliers d'années, appartenir à un groupe était une condition de survie. Notre cerveau en a gardé une sensibilité très forte aux relations, et la qualité de notre entourage fait partie de notre environnement de santé, au même titre que l'air que nous respirons ou la qualité de notre logement. Pourtant, on l'oublie souvent quand on pense hygiène de vie."
+      },
+      {
+        sous_titre: "Ce que montrent les études",
+        texte: "Une méta-analyse publiée en 2010 et portant sur plus de 300 000 personnes a montré que celles qui avaient des relations sociales solides avaient environ 50% de chances de survie en plus sur la période de suivi que celles qui en avaient peu. D'autres travaux associent l'isolement social à une augmentation d'environ 30% du risque de maladies cardiaques et d'AVC. L'ampleur de ces effets est comparable à celle de facteurs de risque reconnus, comme le tabagisme."
+      },
+      {
+        sous_titre: "Un effet direct sur le stress et le cerveau",
+        texte: "Un échange chaleureux, un câlin ou un fou rire libèrent de l'ocytocine, une hormone qui favorise l'apaisement et diminue la réactivité au stress. Se sentir soutenu aide à mieux traverser les périodes difficiles : le même événement stressant est vécu moins intensément quand on peut en parler à quelqu'un. À l'inverse, l'isolement prolongé est associé à plus d'anxiété, de dépression et de troubles du sommeil, et il fait partie des facteurs de risque de déclin cognitif identifiés par les experts."
+      },
+      {
+        sous_titre: "Ce qui compte : la qualité plus que la quantité",
+        texte: "L'étude de Harvard sur le développement adulte, l'une des plus longues jamais menées, suit des participants depuis plus de 80 ans. Sa conclusion principale : la qualité des relations est l'un des meilleurs prédicteurs de la santé et du bien-être à long terme. Quelques liens sincères, où l'on se sent écouté et soutenu, valent mieux qu'un grand nombre de contacts superficiels."
+      },
+      {
+        sous_titre: "Solitude choisie ou isolement subi ?",
+        texte: "Apprécier des moments seul est tout à fait sain, et même nécessaire pour se ressourcer. Le problème vient de l'isolement subi, c'est-à-dire le fait d'avoir peu de contacts, ou du sentiment de solitude, qui peut exister même entouré. Ce sentiment est un signal comme la faim ou la soif : il indique un besoin de lien qui mérite d'être écouté. Il touche toutes les tranches d'âge, y compris les jeunes adultes, et pas seulement les personnes âgées."
+      },
+      {
+        sous_titre: "Comment entretenir ses liens au quotidien",
+        texte: "Pas besoin de grands moments : c'est la régularité qui compte. Quelques idées : un appel ou un message à un proche chaque semaine, un repas partagé plutôt que mangé seul devant un écran, un rendez-vous fixe avec une amie ou un ami (marche, café, activité), un cours collectif ou un club (sport, chorale, lecture, jardinage), du bénévolat qui donne du sens tout en créant du lien, ou simplement un échange avec ses voisins et ses commerçants. Une activité de groupe régulière est l'un des moyens les plus simples de rencontrer de nouvelles personnes, car elle crée des occasions naturelles de se revoir."
+      },
+      {
+        sous_titre: "Et les réseaux sociaux ?",
+        texte: "Les échanges en ligne peuvent aider à garder contact avec des proches éloignés, mais ils ne remplacent pas les rencontres en face à face, qui mobilisent le regard, la voix et le toucher. Un usage passif, faire défiler sans interagir, peut être associé à un moins bon moral. Privilégie les appels vidéo ou les rencontres réelles, et utilise les réseaux pour organiser des moments ensemble plutôt que pour les remplacer."
+      },
+      {
+        sous_titre: "Quand en parler à un professionnel ?",
+        texte: "Si le sentiment de solitude dure, pèse sur ton moral ou ton sommeil, ou si tu as du mal à faire le premier pas, n'hésite pas à en parler à ton médecin ou à un psychologue. Ce n'est pas un échec : c'est un besoin humain comme un autre, et il existe des solutions adaptées, comme des associations et des groupes de parole près de chez toi."
+      }
+    ]
+  },
+  {
+    id: 38,
+    titre: "Quel sport choisir ? Des idées pour bouger toute la semaine",
+    pilier: "Mouvement",
+    emoji: "🚴",
+    dateAjout: "2026-12-19",
+    resume: "Des exemples d'activités à pratiquer chaque jour ou quelques fois par semaine pour trouver celle qui te correspond.",
+    contenu: [
+      {
+        sous_titre: "Le meilleur sport est celui que tu aimes",
+        texte: "Il n'existe pas de sport idéal pour tout le monde. Les meilleurs résultats viennent de la régularité, et on reste régulier avec une activité qui plaît, qui est accessible et qui s'intègre dans son emploi du temps. L'OMS recommande 150 à 300 minutes d'activité modérée par semaine, ou 75 à 150 minutes d'activité intense, avec au moins 2 séances de renforcement musculaire. L'idée est de combiner trois types d'activités : le mouvement du quotidien, le cardio et le renforcement."
+      },
+      {
+        sous_titre: "Au quotidien : bouger sans y penser",
+        texte: "Ces activités douces s'ajoutent à ta journée sans demander d'équipement. La marche est la plus accessible : des études associent un nombre de pas quotidien compris entre 6 000 et 10 000, selon l'âge, à une nette baisse du risque de mortalité. Le vélo pour les trajets courts, les escaliers à la place de l'ascenseur, le jardinage, le ménage énergique, la danse dans le salon ou une pause de 5 minutes à marcher chaque heure comptent aussi. Ces gestes réduisent la sédentarité, qui est un facteur de risque en soi."
+      },
+      {
+        sous_titre: "Quelques fois par semaine : le cardio",
+        texte: "Les activités d'endurance renforcent le cœur et le souffle, et améliorent l'énergie. Tu peux choisir selon tes goûts : la course à pied, le vélo, la natation, le rameur, la marche nordique ou la marche rapide, la danse, le fitness ou les sports collectifs (football, basket, volley, handball). Deux à trois séances de 30 à 45 minutes par semaine, à une intensité où tu peux encore parler mais plus chanter, constituent une excellente base."
+      },
+      {
+        sous_titre: "Les options douces pour les articulations",
+        texte: "Si tu as des douleurs articulaires, un excès de poids ou si tu reprends après une longue pause, privilégie les activités à faible impact : la natation, l'aquagym, le vélo, la marche, le rameur ou l'elliptique. Elles sollicitent le cœur et les muscles en ménageant les genoux, les hanches et le dos. Augmente progressivement la durée avant l'intensité."
+      },
+      {
+        sous_titre: "Renforcement et souplesse : les grands oubliés",
+        texte: "Le renforcement musculaire (musculation, exercices au poids du corps, bandes élastiques) maintient la masse musculaire et la densité osseuse, deux séances par semaine suffisent. Le yoga, le pilates, le tai-chi et le qi gong améliorent la souplesse, l'équilibre et la posture, tout en aidant à réguler le stress. Ils sont particulièrement utiles pour compléter une activité cardio ou pour les personnes qui travaillent assises."
+      },
+      {
+        sous_titre: "Les sports collectifs et de groupe",
+        texte: "Pratiquer à plusieurs est un atout : l'engagement vis-à-vis des autres aide à rester régulier, et le plaisir partagé fait de l'effort un moment social, bénéfique aussi pour le moral. Pense aux clubs locaux, aux cours collectifs en salle ou en association, aux groupes de marche ou de course, à la danse (rock, salsa, danses traditionnelles), à l'escalade ou aux sports de raquette (tennis, badminton, padel)."
+      },
+      {
+        sous_titre: "Un exemple de semaine type",
+        texte: "Voici une semaine réaliste qui respecte les recommandations : tous les jours, 20 à 30 minutes de marche ou de déplacements actifs ; le mardi, 30 minutes de renforcement musculaire à la maison ; le jeudi, une séance de cardio de 40 minutes (vélo, natation ou course) ; le samedi, une activité plaisir en groupe (sport collectif, randonnée, danse) ; le dimanche, 10 à 15 minutes d'étirements ou de yoga. Adapte-la à ton niveau et commence plus doucement si besoin : mieux vaut peu mais régulier."
+      },
+      {
+        sous_titre: "Commencer en sécurité",
+        texte: "Augmente progressivement la durée et l'intensité, échauffe-toi avant l'effort et laisse-toi des jours de récupération. Si tu as une maladie chronique, des douleurs persistantes, si tu reprends après une longue interruption, ou si tu es enceinte, demande l'avis de ton médecin ou d'un kinésithérapeute pour adapter ta pratique. Une douleur aiguë pendant l'effort est un signal d'arrêt, pas de dépassement."
+      }
+    ]
+  },
+  {
+    id: 39,
+    titre: "Nutrition et sport : adapter son alimentation",
+    pilier: "Mouvement",
+    emoji: "🍌",
+    dateAjout: "2026-12-19",
+    resume: "Que manger avant, pendant et après l'effort, et comment ajuster ses repas selon le sport pratiqué.",
+    contenu: [
+      {
+        sous_titre: "L'alimentation, carburant et matériau de récupération",
+        texte: "Ce que tu manges alimente ton effort et permet à ton corps de se réparer et de progresser après. Pour une activité douce comme la marche ou le yoga, une alimentation équilibrée et variée suffit : pas besoin de produits spécifiques. C'est quand l'activité devient plus fréquente, plus longue ou plus intense que des ajustements deviennent utiles."
+      },
+      {
+        sous_titre: "Les glucides : le carburant principal",
+        texte: "Pendant un effort prolongé ou intense, les muscles utilisent surtout le glycogène, issu des glucides. Privilégie les sources complètes et peu transformées : flocons d'avoine, pain complet, riz, pâtes, patate douce, légumineuses et fruits. Les besoins augmentent avec la durée et l'intensité de l'entraînement : ils sont plus élevés pour une sortie de course de 1h30 que pour une séance de renforcement de 30 minutes."
+      },
+      {
+        sous_titre: "Les protéines : réparer et construire",
+        texte: "Les protéines servent à réparer les fibres musculaires sollicitées par l'effort. Les besoins des personnes actives se situent généralement entre 1,4 et 2 g par kilo de poids de corps et par jour, selon le sport et l'intensité. Répartis-les sur la journée, avec environ 20 à 30 g à chaque repas : œufs, volaille, poisson, produits laitiers, légumineuses, tofu. Pour la plupart des pratiquants, l'alimentation suffit à couvrir ces besoins, et les poudres protéinées ne sont pas indispensables."
+      },
+      {
+        sous_titre: "Avant l'effort",
+        texte: "Prends un repas 2 à 3 heures avant, riche en glucides complexes, modéré en protéines et pauvre en graisses et en fibres pour limiter les troubles digestifs. Si le repas est plus proche de l'effort, une petite collation facile à digérer 30 à 60 minutes avant (une banane, une compote, quelques fruits secs ou une tranche de pain avec du miel) suffit. Teste toujours les nouveautés à l'entraînement, jamais le jour d'une compétition."
+      },
+      {
+        sous_titre: "Pendant l'effort et l'hydratation",
+        texte: "Pour un effort de moins d'une heure, l'eau suffit. Au-delà, ou en cas de forte chaleur, ajoute des glucides (fruits secs, banane, barres simples) et un peu de sel pour compenser les pertes par la sueur. Bois régulièrement par petites gorgées sans attendre d'avoir soif. Tu peux vérifier ton hydratation grâce à la couleur de tes urines : elles doivent rester jaune pâle."
+      },
+      {
+        sous_titre: "Après l'effort : récupérer",
+        texte: "Dans les 2 heures qui suivent, associe des protéines et des glucides pour reconstituer tes réserves et réparer tes muscles : un yaourt grec avec des fruits et des oléagineux, des œufs avec du pain complet, du riz avec du poisson ou des lentilles et des légumes. Réhydrate-toi, et n'oublie pas qu'un repas équilibré ensuite fait aussi partie de la récupération. Le sommeil reste ton meilleur allié."
+      },
+      {
+        sous_titre: "Adapter selon ton sport",
+        texte: "Pour un sport d'endurance (course, vélo, natation), mise sur des glucides suffisants à chaque repas, surtout les jours de grosses sorties. Pour la musculation et le renforcement, veille à un apport régulier en protéines et à un apport énergétique suffisant pour progresser. Pour les sports collectifs, qui alternent efforts brefs et intenses, un bon petit-déjeuner et une collation avant le match aident à tenir. Pour les activités douces du quotidien, garde ton assiette équilibrée habituelle."
+      },
+      {
+        sous_titre: "Manger assez pour soutenir son activité",
+        texte: "Quand l'activité augmente, les besoins en énergie augmentent aussi. Ne pas manger assez par rapport à ce que l'on dépense peut conduire à de la fatigue persistante, des blessures répétées, une baisse des performances et des perturbations hormonales, comme des troubles du cycle menstruel. Si tu te reconnais dans ces signes, parles-en à ton médecin, à un médecin du sport ou à un diététicien. Un accompagnement personnalisé est aussi recommandé en cas de pathologie, de régime particulier ou de pratique intensive."
+      }
+    ]
+  }
 ];
+
+const DUREE_NOUVEAU_JOURS = 30;
+
+const estNouveau = (article) => {
+  if (!article.dateAjout) return false;
+  const debut = new Date(article.dateAjout + 'T00:00:00');
+  const joursEcoules = (Date.now() - debut.getTime()) / 86400000;
+  return joursEcoules >= 0 && joursEcoules < DUREE_NOUVEAU_JOURS;
+};
 
 const iconesParId = {
   1: Factory, 2: HeartPulse, 3: PersonStanding, 4: Droplet, 5: AlertTriangle,
@@ -1061,7 +1197,7 @@ const iconesParId = {
   21: Frown, 22: Flame, 23: Heart, 24: Clock, 25: Dumbbell,
   26: Bath, 27: Recycle, 28: Beef, 29: CigaretteOff, 30: Candy,
   31: Droplets, 32: Brain, 33: BedDouble, 34: Coffee, 35: Fish,
-  36: BedDouble,
+  36: BedDouble, 37: Users, 38: Bike, 39: Apple,
 };
 
 const THEMES_ARTICLES = {
@@ -1084,6 +1220,7 @@ const STYLE_ARTICLES = `
 .serenitine-articles .articles-icone { box-sizing: border-box; display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; }
 .serenitine-articles .articles-carte-corps { flex: 1; min-width: 0; }
 .serenitine-articles .articles-badge { display: inline-block; padding: 4px 9px; border-radius: 20px; font-size: 10px; font-weight: 500; line-height: 1.5; }
+.serenitine-articles .articles-nouveau { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 20px; background: #5c3d2e; color: #fffaf3; font-size: 10px; font-weight: 600; line-height: 1.6; letter-spacing: .02em; vertical-align: middle; }
 .serenitine-articles .articles-carte h3 { margin: 9px 0 7px; color: #5c3d2e; font-size: 15px; font-weight: 600; line-height: 1.5; }
 .serenitine-articles .articles-carte p { margin: 0; color: #786b5e; font-size: 12px; line-height: 1.8; }
 .serenitine-articles .articles-fleche { align-self: center; flex-shrink: 0; color: #92765b; }
@@ -1120,7 +1257,10 @@ function Article({ article, onRetour }) {
           <span className="articles-badge" style={{ background: theme.fond, color: theme.couleur }}>
             {article.pilier}
           </span>
-          <h2>{article.titre}</h2>
+          <h2>
+            {article.titre}
+            {estNouveau(article) && <span className="articles-nouveau">Nouveau</span>}
+          </h2>
           <p className="lecture-resume">{article.resume}</p>
         </header>
         {article.contenu.map((section, i) => (
@@ -1166,24 +1306,24 @@ function Ressources() {
     return () => cancelAnimationFrame(frame);
   }, [articleId]);
 
- const normaliser = (texte) =>
-  texte
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
+  const normaliser = (texte) =>
+    texte
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
 
-const motsRecherches = normaliser(recherche.trim())
-  .split(/\s+/)
-  .filter(Boolean);
+  const motsRecherches = normaliser(recherche.trim())
+    .split(/\s+/)
+    .filter(Boolean);
 
-const articlesFiltres = articles.filter(a => {
-  const categorieOk =
-    pilierActif === 'Tous' || a.pilier === pilierActif;
+  const articlesFiltres = articles.filter(a => {
+    const categorieOk =
+      pilierActif === 'Tous' || a.pilier === pilierActif;
 
-  const texte = normaliser(a.titre);
-  
-  return categorieOk && motsRecherches.every(mot => texte.includes(mot));
-});
+    const texte = normaliser(a.titre);
+
+    return categorieOk && motsRecherches.every(mot => texte.includes(mot));
+  });
 
   if (articleId) {
     const articleActif = articles.find(a => a.id === Number(articleId));
@@ -1211,53 +1351,53 @@ const articlesFiltres = articles.filter(a => {
         </p>
       </div>
 
-<div style={{ marginBottom: 14 }}>
-  <label
-    htmlFor="recherche-articles"
-    style={{
-      display: 'block',
-      marginBottom: 8,
-      color: '#304c60',
-      fontSize: 13,
-      fontWeight: 500,
-    }}
-  >
-    Rechercher un article
-  </label>
+      <div style={{ marginBottom: 14 }}>
+        <label
+          htmlFor="recherche-articles"
+          style={{
+            display: 'block',
+            marginBottom: 8,
+            color: '#304c60',
+            fontSize: 13,
+            fontWeight: 500,
+          }}
+        >
+          Rechercher un article
+        </label>
 
-  <div
-    style={{
-      display: 'flex',
-      alignItems: 'center',
-      gap: 10,
-      padding: '12px 14px',
-      background: '#fffdf9',
-      border: '1px solid #e8dece',
-      borderRadius: 16,
-    }}
-  >
-    <Search size={19} color="#92765b" aria-hidden="true" />
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 10,
+            padding: '12px 14px',
+            background: '#fffdf9',
+            border: '1px solid #e8dece',
+            borderRadius: 16,
+          }}
+        >
+          <Search size={19} color="#92765b" aria-hidden="true" />
 
-    <input
-      id="recherche-articles"
-      type="search"
-      value={recherche}
-      onChange={e => setRecherche(e.target.value)}
-      placeholder="Sommeil, stress, protéines…"
-      style={{
-        flex: 1,
-        minWidth: 0,
-        width: '100%',
-        padding: '4px 0',
-        border: 'none',
-        background: 'transparent',
-        color: '#5c5045',
-        font: 'inherit',
-        fontSize: 14,
-      }}
-    />
-  </div>
-</div>
+          <input
+            id="recherche-articles"
+            type="search"
+            value={recherche}
+            onChange={e => setRecherche(e.target.value)}
+            placeholder="Sommeil, stress, protéines…"
+            style={{
+              flex: 1,
+              minWidth: 0,
+              width: '100%',
+              padding: '4px 0',
+              border: 'none',
+              background: 'transparent',
+              color: '#5c5045',
+              font: 'inherit',
+              fontSize: 14,
+            }}
+          />
+        </div>
+      </div>
 
       <div className="articles-filtres" role="group" aria-label="Catégories d’articles">
         {PILIERS.map(p => {
@@ -1295,7 +1435,10 @@ const articlesFiltres = articles.filter(a => {
               </span>
               <div className="articles-carte-corps">
                 <span className="articles-badge" style={{ background: theme.fond, color: theme.couleur }}>{a.pilier}</span>
-                <h3>{a.titre}</h3>
+                <h3>
+                  {a.titre}
+                  {estNouveau(a) && <span className="articles-nouveau">Nouveau</span>}
+                </h3>
                 <p>{a.resume}</p>
               </div>
               <span className="articles-fleche" aria-hidden="true">→</span>

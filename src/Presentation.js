@@ -1,6 +1,6 @@
+
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { UserRound } from 'lucide-react';
 
 const STYLE_PRESENTATION = `
 .presentation-page {
@@ -31,16 +31,15 @@ const STYLE_PRESENTATION = `
   border-radius: 22px;
 }
 
-.presentation-icone {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
+.presentation-photo {
+  display: block;
+  width: 104px;
+  height: 104px;
   margin-bottom: 16px;
   border-radius: 50%;
+  border: 3px solid #e8eff4;
+  object-fit: cover;
   background: #e8eff4;
-  color: #526f84;
 }
 
 .presentation-entete h2 {
@@ -112,9 +111,13 @@ function Presentation() {
 
       <article>
         <header className="presentation-entete">
-          <span className="presentation-icone" aria-hidden="true">
-            <UserRound size={26} strokeWidth={1.6} />
-          </span>
+          <img
+            src="/anais.png"
+            alt="Anaïs Pata, créatrice de Sérénitine"
+            className="presentation-photo"
+            width="104"
+            height="104"
+          />
 
           <h2>Qui suis-je ?</h2>
 
